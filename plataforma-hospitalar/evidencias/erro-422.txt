@@ -1,0 +1,14 @@
+POST inválido (sem CPF)
+Status: 422 Unprocessable Entity
+Resposta:
+{
+  "codigo": "dados_invalidos",
+  "mensagem": "A requisição não atende ao contrato.",
+  "detalhes": [
+    {
+      "campo": "body.cpf",
+      "mensagem": "Field required",
+      "tipo": "missing"
+    }
+  ]
+}

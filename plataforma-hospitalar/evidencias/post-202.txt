@@ -1,0 +1,12 @@
+POST /elegibilidades
+Status: 202 Accepted
+Resposta:
+{
+  "protocolo": "f4bd29ab-6d6e-474a-9a33-0342b84e6f7a",
+  "situacao": "recebida",
+  "criado_em": "2026-08-24T00:21:33.479069Z"
+}
+
+Location:
+/elegibilidades/f4bd29ab-6d6e-474a-9a33-0342b84e6f7a
+
